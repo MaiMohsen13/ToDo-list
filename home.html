@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home - Todo List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <div class="left">
+      <img src="c:\ToDo List\icons8-todo-list-64.png" alt="Logo">
+      <h1>Your Tasks</h1>
+      <p>Stay productive and keep track of everything that matters.</p>
+    </div>
+    <div class="right">
+      <div class="container">
+        <h2>Todo List</h2>
+        <button id="logoutBtn">Logout</button>
+        <form id="todoForm">
+          <input type="text" id="todoInput" placeholder="Enter a task..." required>
+          <button type="submit">Add Task</button>
+        </form>
+        <ul id="todoList"></ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>
