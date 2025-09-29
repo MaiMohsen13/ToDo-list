@@ -23,7 +23,7 @@ body {
   box-shadow: 0 10px 25px rgba(0,0,0,0.1);
 }
 
-/* Left side */
+
 .left {
   flex: 1;
   background: linear-gradient(135deg, #1e3c72, #2a5298);
@@ -52,7 +52,7 @@ body {
   line-height: 1.5;
 }
 
-/* Right side */
+
 .right {
   flex: 1;
   display: flex;
@@ -122,7 +122,7 @@ a:hover {
   text-decoration: underline;
 }
 
-/* Todo List */
+
 #todoForm {
   display: flex;
   gap: 10px;
@@ -160,7 +160,7 @@ a:hover {
   background: #c0392b;
 }
 
-/* Responsive */
+
 @media (max-width: 768px) {
   .wrapper {
     flex-direction: column;
@@ -173,4 +173,5 @@ a:hover {
   .right {
     padding: 30px 20px;
   }
+
 }
